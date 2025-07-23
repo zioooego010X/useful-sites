@@ -2,7 +2,7 @@
 ##useful sites for cyber security
 
 ### 🔍 Cybersecurity Search Engines
-
+-  **Quake** - cyber threat intelligence platform that scans and monitors the internet for exposed devices and security vulnerabilities.
 - **Dehashed** – Leaked credentials and account info  
 - **SearchCode** – Search open source code repositories  
 - **DorkSearch** – Advanced Google dorking for vulnerabilities  
@@ -28,6 +28,7 @@
 - **ONYPHE** — Collects cyber-threat intelligence data
 - **GreyNoise** — Search for devices connected to the internet
 - **Archive.org/Web** — Historical Web Page Archive
+- **LeakIX** is a red‑team focused cyber‑intelligence platform combining a search engine for discovering exposed services and misconfigurations with an integrated reporting system to notify affected parties
 __________________________________________________________________________________________________________
 ## General Search Engines
 Google
